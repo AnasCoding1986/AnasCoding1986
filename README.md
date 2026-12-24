@@ -51,8 +51,7 @@ A community forum with user, admin and super-admin roles. The server verifies ev
 </tr>
 </table>
 
-- **[Site Doctor](https://github.com/AnasCoding1986/site-doctor)**: an AI agent that audits a web page for accessibility and SEO, waits for your approval on each fix, and writes the report. Python, Google ADK.
-- **[JWT Auth API](https://github.com/AnasCoding1986/Git_Backend)**: a small sign-in backend you can read in ten minutes. Node.js, Express, MongoDB.
+Also open: **[JWT Auth API](https://github.com/AnasCoding1986/Git_Backend)**, a small sign-in backend you can read in ten minutes. Node.js, Express, MongoDB.
 
 ## What I work with
 
