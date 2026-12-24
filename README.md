@@ -1,126 +1,54 @@
-<div align="center">
-  <img src="https://i.ibb.co.com/1JnF4cpH/in-Banner-6.png" alt="Azizul Rabby Chowdhury — MERN Stack Engineer" width="100%" />
-</div>
+# Azizul Rabby Chowdhury (Anas)
 
-<br />
+**Full-Stack MERN Engineer · Founder of [Anchorstack](https://anchorstacklabs.com)**
 
-<div align="center">
-  <h1>Azizul Rabby Chowdhury (Anas)</h1>
-  <p><strong>Full Stack MERN Engineer · Backend Architecture · Scalable Systems</strong></p>
-  <p>
-    <a href="mailto:anassust.scw@gmail.com">✉ Email</a> &nbsp;·&nbsp;
-    <a href="https://github.com/AnasCoding1986">GitHub</a> &nbsp;·&nbsp;
-    <a href="https://www.linkedin.com/in/anascodeworks">LinkedIn</a> &nbsp;·&nbsp;
-    <a href="https://my-portfolio-alphadun-71.vercel.app/">🌐 Portfolio</a>
-  </p>
-</div>
+I design, build and launch web applications end to end: React and TypeScript on the front, Node.js APIs and databases behind them. Based in Sylhet, Bangladesh (UTC+6), working with clients remotely.
+
+[Email](mailto:hello@anchorstacklabs.com) · [LinkedIn](https://www.linkedin.com/in/anascodeworks) · [Portfolio](https://my-portfolio-alpha-dun-71.vercel.app/) · [Anchorstack](https://anchorstacklabs.com)
 
 ---
 
-## About
+## Client work
 
-I build full-stack web applications with the MERN stack — focused on **clean architecture**, **backend-first design**, and **long-term scalability**.
+### Holavia: publishing platform for a health blog
+**[holavia.org](https://holavia.org)** · live · private repository
 
-Most products start fast and become fragile. I solve that from day one:
-- Clear API layers with predictable request flow
-- Scalable MongoDB schemas with efficient indexing
-- Performance-optimized frontend & backend systems
-- Secure authentication with layered access control
+A public reading site plus a private dashboard where the owner writes and publishes without touching code.
 
-Systems I ship are easy to extend, debug, and scale.
+- Rich-text editor with draft autosave, preview and a publish checklist
+- Owner-only access checked on the server, with row-level security in the database
+- Article HTML sanitized against a strict allowlist
+- Images resized and converted to WebP in the browser before upload
+- Sitemap, RSS, structured data and share images
 
----
+`React 19` `TypeScript` `TanStack Start` `Supabase` `Tailwind CSS`
 
-## Tech Stack
+### Platinum Heights: real-estate project website
+**[platinumresidenceproperties.com](https://www.platinumresidenceproperties.com)** · live · private repository
 
-| Layer | Technologies |
-|---|---|
-| **Frontend** | React.js, JavaScript (ES6+), Tailwind CSS |
-| **Backend** | Node.js, Express.js |
-| **Database** | MongoDB (schema design, indexing, query optimization) |
-| **Auth & Security** | JWT, Firebase Auth, RBAC |
-| **Deployment** | Vercel, Netlify |
-| **Tooling** | Git, GitHub |
+Website for a mixed-use tower in Sylhet, covering residences, commercial space, amenities and location, with direct WhatsApp enquiries.
+
+`React` `TypeScript` `Tailwind CSS`
 
 ---
 
-## Featured Project — DialogueDock
+## Open code
 
-> A production-grade full-stack community platform — designed and built end-to-end as sole engineer.
-
-| Metric | Result |
-|---|---|
-| ⚡ Time-to-interactive | < 3 seconds |
-| 🖥 Scroll performance | 60fps on large datasets |
-| 🔗 API endpoints | 20+ with structured architecture |
-| 🔐 Access control | 3-tier RBAC, zero bypass |
-
-🔗 [Live Demo](https://dialoguedock.vercel.app/) · [`dialogue-dock-client`](https://github.com/AnasCoding1986/dialogue-dock-client) · [`dialogue-dock-server`](https://github.com/AnasCoding1986/dialogue-dock-server)
+| Project | What it is | Stack |
+|---|---|---|
+| **DialogueDock** · [live](https://dialoguedock.vercel.app/) · [client](https://github.com/AnasCoding1986/dialogue-dock-client) · [server](https://github.com/AnasCoding1986/dialogue-dock-server) | Community forum with user, admin and super-admin roles, live updates and Stripe | React, Express, MongoDB, Firebase, Socket.IO |
+| **[Site Doctor](https://github.com/AnasCoding1986/site-doctor)** | Agent that audits a page for accessibility and SEO, proposes fixes for approval and writes a PDF report | Python, Google ADK |
+| **[JWT Auth API](https://github.com/AnasCoding1986/Git_Backend)** | Small, readable authentication backend | Node.js, Express, MongoDB |
 
 ---
 
-## Other Projects
+## Tools I use
 
-### 🏢 PulseDesk AI — Agency Management SaaS Dashboard
-> Full-Stack MERN Engineer & SaaS Dashboard Developer
-
-A SaaS dashboard for agencies and remote teams — managing analytics, projects, client workflows, and operational insights from a single workspace.
-
-| Module | Description |
-|---|---|
-| 📊 Analytics Dashboard | Real-time metrics and data visualizations |
-| 🤖 AI-Powered Insights | Intelligent reporting and recommendations |
-| 📁 Project Tracking | End-to-end project lifecycle management |
-| 👥 Client Management | Structured client workflow and CRM |
-| 🔐 Role-Based Workspace | Granular access control per user role |
-| 📱 Responsive UI | Fully adaptive SaaS interface across devices |
-
-**Stack:** React · Node.js · Express · MongoDB · Tailwind CSS
-
-🔗 [Live Demo](https://pulse-desk-ai-frontend.vercel.app/) · [`PulseDesk_AI_Frontend`](https://github.com/AnasCoding1986/PulseDesk_-AI_Frontend-) · [`PulseDesk_AI_Backend`](https://github.com/AnasCoding1986/PulseDesk_AI_Backend)
+**Frontend:** React, TypeScript, JavaScript, Tailwind CSS  
+**Backend:** Node.js, Express, REST APIs, JWT, role-based access  
+**Data:** MongoDB, Supabase (PostgreSQL)  
+**Also:** Firebase Auth, Stripe, Git, Vercel
 
 ---
 
-### 🛒 Velora AI — AI-Powered MERN Commerce Operations Dashboard
-> Full-Stack MERN Developer & SaaS Dashboard Engineer
-
-An AI-powered MERN commerce operations dashboard covering analytics, reporting, inventory monitoring, vendor management, and admin workflows.
-
-| Feature | Description |
-|---|---|
-| 🤖 AI-Powered Insights | Intelligent analytics and automated recommendations |
-| 📈 Revenue Dashboards | Real-time revenue tracking and performance reporting |
-| 📦 Inventory & Orders | Live inventory monitoring and order tracking |
-| 🏪 Vendor Management | Structured vendor workflows and admin controls |
-| 🧩 Component Architecture | Reusable React components for scalable UI |
-| 📱 Responsive UI | Fully adaptive SaaS dashboard across devices |
-
-**Stack:** React · Node.js · Express · MongoDB
-
-🔗 [Live Demo](https://velora-ai-frontend.vercel.app/) · [`VeloraAI_Frontend`](https://github.com/AnasCoding1986/VeloraAI_Frontend) · [`VeloraAI_Backend`](https://github.com/AnasCoding1986/VeloraAI_Backend)
-
----
-
-- 🧱 Deepening system design fundamentals
-- 🔗 Advanced API architecture
-- ⚡ Performance optimization
-- 🔷 Next.js & TypeScript exploration
-
----
-
-## GitHub Activity
-
-<div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=AnasCoding1986&show_icons=true&hide_border=true&theme=github_dark&count_private=true&include_all_commits=true&cache_seconds=1800" />
-  <img height="170em" src="https://streak-stats.demolab.com?user=AnasCoding1986&theme=github-dark&hide_border=true&cache_seconds=1800" />
-</div>
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnasCoding1986&layout=compact&theme=github_dark&hide_border=true&langs_count=6&cache_seconds=1800" />
-</div>
-
----
-
-<div align="center">
-  <sub>Open to remote roles & startup environments where performance and architecture matter.</sub><br />
-  <sub>📧 <a href="mailto:anassust.scw@gmail.com">anassust.scw@gmail.com</a></sub>
-</div>
+Have a project in mind? Write to **[hello@anchorstacklabs.com](mailto:hello@anchorstacklabs.com)**.
