@@ -11,7 +11,7 @@ I design, build and launch web applications end to end: React and TypeScript on 
 ## Client work
 
 ### Holavia: publishing platform for a health blog
-**[holavia.org](https://holavia.org)** · live · private repository
+**[holavia.org](https://holavia.org)** · live · [source](https://github.com/AnasCoding1986/Holavia)
 
 A public reading site plus a private dashboard where the owner writes and publishes without touching code.
 
