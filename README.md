@@ -4,7 +4,7 @@
 
 I'm Anas, a full-stack MERN engineer in Sylhet, Bangladesh, and the founder of [Anchorstack](https://anchorstacklabs.com). I take web applications from first sketch to live site: the interface, the API, the database and the launch.
 
-**[Start a project](mailto:hello@anchorstacklabs.com)** &nbsp;·&nbsp; [Portfolio](https://my-portfolio-alpha-dun-71.vercel.app/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/anascodeworks)
+**[Start a project](mailto:hello@anchorstacklabs.com)** &nbsp;·&nbsp; [Portfolio](https://my-portfolio-alpha-dun-71.vercel.app/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/azizulrabby)
 
 <br>
 
