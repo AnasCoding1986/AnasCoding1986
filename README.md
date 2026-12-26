@@ -50,7 +50,11 @@ A community forum with user, admin and super-admin roles. The server verifies ev
 
 <br clear="both">
 
-Also open: **[JWT Auth API](https://github.com/AnasCoding1986/Git_Backend)**, a small, tested sign-in backend you can read in ten minutes. Node.js, Express, MongoDB.
+Also open: **[JWT Auth API](https://github.com/AnasCoding1986/jwt-auth-api)**, a small, tested sign-in backend you can read in ten minutes. Node.js, Express, MongoDB.
+
+## Open source
+
+My [pull request to Meilisearch](https://github.com/meilisearch/meilisearch-js-plugins/pull/1537) is open for review. It lets search highlighting accept tags that contain regular expression characters.
 
 ## What I work with
 
