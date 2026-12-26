@@ -1,14 +1,13 @@
-<p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Azizul Rabby Chowdhury. I build the whole path, from the click to the database.">
-</p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/hero-phone.svg">
+  <img src="assets/hero.svg" width="100%" alt="Azizul Rabby Chowdhury. I help property businesses win more buyers in Bangla and English.">
+</picture>
 
 Full-stack engineer and founder of [Anchorstack](https://anchorstacklabs.com). I help property businesses win more buyers in Bangla and English, with video content and AI-powered enquiry replies.
 
 I'm Anas, based in Sylhet, Bangladesh. I take a web app all the way from the screen to the database, and most of the code below is open for you to read.
 
 **[Email me](mailto:hello@anchorstacklabs.com)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/azizulrabby)
-
-<br>
 
 ## Client work
 
