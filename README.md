@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/hero-phone.svg">
-  <img src="assets/hero.svg" width="100%" alt="Azizul Rabby Chowdhury. I help property businesses win more buyers in Bangla and English.">
+  <source media="(max-width: 600px)" srcset="assets/banner-phone.svg">
+  <img src="assets/banner.svg" width="100%" alt="Azizul Rabby Chowdhury. I help property businesses win more buyers in Bangla and English.">
 </picture>
 
 Full-stack engineer and founder of [Anchorstack](https://anchorstacklabs.com). I help property businesses win more buyers in Bangla and English, with video content and AI-powered enquiry replies.
