@@ -17,7 +17,7 @@ I'm Anas, based in Sylhet, Bangladesh. I take a web app all the way from the scr
 
 A ten-page website for a residential and commercial tower in Sylhet. Buyers check floor plans and location, then call or message on WhatsApp. I also make the project's Facebook reels.
 
-`React` `TypeScript` `Tailwind CSS`
+`React` `TypeScript` `Tailwind CSS` `Lovable`
 
 [Visit site](https://www.platinumresidenceproperties.com) · client source is private
 
