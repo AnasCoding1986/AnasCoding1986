@@ -36,19 +36,29 @@ A health blog its owner runs alone: writing, previewing and publishing from a pr
 
 <br clear="both">
 
-## My own project
+## My own projects
 
 <a href="https://dialoguedock.vercel.app"><img src="assets/dialoguedock.jpg" align="right" width="400" alt="DialogueDock home page with the headline Spark Conversations That Matter"></a>
 
 ### DialogueDock
 
-A community forum with user, admin and super-admin roles. The server verifies every sign-in, checks who owns what, and confirms payments with Stripe before upgrading a member. Twelve tests cover sign-in, roles, ownership and payments.
+A community forum with user, admin and super-admin roles. The server verifies every sign-in, checks who owns what, and confirms payments with Stripe before upgrading a member. Automated tests cover sign-in, roles, votes, expired sessions and payments, and run on every push.
 
 `React` `Express` `MongoDB` `Firebase` `Stripe`
 
 [Visit site](https://dialoguedock.vercel.app) · [Client](https://github.com/AnasCoding1986/dialogue-dock-client) · [Server](https://github.com/AnasCoding1986/dialogue-dock-server)
 
 <br clear="both">
+
+### Site Doctor
+
+A GitHub Action that finds accessibility and SEO problems on a web page and asks Gemini to write the fixes. The model is never trusted blindly: code checks every fix, and a person decides what to keep. It started as a course capstone.
+
+`Python` `Google ADK` `Gemini` `GitHub Actions`
+
+[Source](https://github.com/AnasCoding1986/site-doctor) · [Fixes from a real run](https://github.com/AnasCoding1986/site-doctor#example)
+
+<br>
 
 Also open: **[JWT Auth API](https://github.com/AnasCoding1986/jwt-auth-api)**, a small, tested sign-in backend you can read in ten minutes. Node.js, Express, MongoDB.
 
@@ -61,5 +71,5 @@ My [pull request to Meilisearch](https://github.com/meilisearch/meilisearch-js-p
 **Interface** &nbsp; React, TypeScript, JavaScript, Tailwind CSS  
 **Server** &nbsp; Node.js, Express, REST APIs, JWT, role-based access  
 **Data** &nbsp; MongoDB, PostgreSQL through Supabase  
-**AI** &nbsp; Mistral AI function calling on live market data, in a team project  
+**AI** &nbsp; Gemini with Google ADK, and Mistral AI function calling on live market data in a team project  
 **Services** &nbsp; Firebase Auth, Stripe, Vercel, Cloudflare Workers
